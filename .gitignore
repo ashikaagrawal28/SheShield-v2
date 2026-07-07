@@ -1,0 +1,7 @@
+﻿node_modules/
+.env
+build/
+*.log
+build_log.txt
+jest_error.txt
+test_error.txt
